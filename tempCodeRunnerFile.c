@@ -1,4 +1,22 @@
-for (int i = 0; i < n; i++)
+#include <stdio.h>
+int main()
+{
+    int n;
+    scanf("%d", &n);
+    int arry[n];
+    for (int i = 0; i < n; i++)
+    {
+        scanf("%d", &arry[i]);
+    }
+    for (int i = 0; i < n; i++)
+    {
+        if (arry[i] == 0)
         {
-            printf("%d ", arr[i]);
+            printf("HARD");
+            break;
         }
+        else{
+            printf("EASY");
+        }
+    }
+}

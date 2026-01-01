@@ -30,8 +30,8 @@
 #function and modules
 
 # def claclute_sum(a,b):
-#     result=claclute_sum(6,6)
-#     print(result)
+    # result=claclute_sum(6,6)
+    # print(result)
 
 # import math 
 # print(math.sqrt(16))
